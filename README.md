@@ -360,9 +360,4 @@ Possible improvements:
 
 ---
 
-## 📄 License
-
-MIT License — Free for personal and research use.
-
----
-Give it a star ⭐ if you like it :)
+#Give it a star ⭐ if you like it :)
